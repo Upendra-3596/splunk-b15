@@ -1,0 +1,12 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: payment-service
+
+logging:
+  level:
+    root: INFO
+  file:
+    name: C:/logs/payment-service.log

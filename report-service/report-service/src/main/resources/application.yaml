@@ -1,0 +1,12 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: report-service
+
+logging:
+  level:
+    root: INFO
+  file:
+    name: C:/logs/report-service.log
